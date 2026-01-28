@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "nome": "Área A",
+        "classificacao": "Crítico"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.9,
+              -15.8
+            ],
+            [
+              -47.85,
+              -15.8
+            ],
+            [
+              -47.85,
+              -15.85
+            ],
+            [
+              -47.9,
+              -15.85
+            ],
+            [
+              -47.9,
+              -15.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "nome": "Área B",
+        "classificacao": "Adequado"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -47.88,
+              -15.82
+            ],
+            [
+              -47.83,
+              -15.82
+            ],
+            [
+              -47.83,
+              -15.87
+            ],
+            [
+              -47.88,
+              -15.87
+            ],
+            [
+              -47.88,
+              -15.82
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
